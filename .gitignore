@@ -1,0 +1,30 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+
+# Sensitive docs
+docs/secrets.txt
+docs/twilio_2FA_recovery_code.txt
